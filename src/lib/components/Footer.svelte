@@ -1,11 +1,11 @@
 <script>
-  import logo from '../../assets/ark_logo_only.png'
+  import LogoMark from './LogoMark.svelte'
 </script>
 
 <footer class="footer">
   <div class="inner">
     <a href="#top" class="brand">
-      <img src={logo} alt="" class="brand-icon" />
+      <LogoMark />
       <span>Zero<span>Ark</span></span>
     </a>
     <p class="copy">&copy; {new Date().getFullYear()} ZeroArk. All rights reserved.</p>
@@ -19,7 +19,8 @@
 <style>
   .footer {
     padding: 2rem 1.5rem;
-    border-top: 1px solid var(--gray-200);
+    background: var(--bg);
+    border-top: 1px solid var(--border);
   }
 
   .inner {
@@ -41,20 +42,20 @@
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
+    color: var(--white);
   }
 
   .brand span span {
     color: var(--red);
   }
 
-  .brand-icon {
+  .brand :global(.logo-mark) {
     width: 22px;
-    height: auto;
   }
 
   .copy {
     font-size: 0.8125rem;
-    color: var(--gray-400);
+    color: var(--text-subtle);
   }
 
   .links {
@@ -65,12 +66,12 @@
   .links a {
     font-size: 0.8125rem;
     font-weight: 500;
-    color: var(--gray-600);
+    color: var(--text-subtle);
     transition: color 0.25s;
   }
 
   .links a:hover {
-    color: var(--black);
+    color: var(--white);
   }
 
   @media (max-width: 640px) {

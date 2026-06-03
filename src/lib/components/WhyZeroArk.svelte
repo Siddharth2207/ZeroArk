@@ -57,7 +57,8 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    border-top: 1px solid var(--gray-200);
+    background: var(--bg);
+    border-top: 1px solid var(--border);
   }
 
   .container {
@@ -92,14 +93,15 @@
 
   .card {
     padding: 2rem;
-    border: 1px solid var(--gray-200);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
     border-radius: 12px;
     transition: border-color 0.3s, box-shadow 0.3s;
   }
 
   .card:hover {
-    border-color: var(--gray);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.05);
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
   }
 
   .num {
@@ -119,7 +121,7 @@
 
   .card p {
     font-size: 0.9375rem;
-    color: var(--gray-600);
+    color: var(--text-muted);
     line-height: 1.65;
   }
 

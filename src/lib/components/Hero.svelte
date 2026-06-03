@@ -2,7 +2,7 @@
   import { motion } from '@humanspeak/svelte-motion'
   import LoadingDots from './LoadingDots.svelte'
   import HeroBackground from './HeroBackground.svelte'
-  import logo from '../../assets/zero_ark_final.png'
+  import LogoMark from './LogoMark.svelte'
 
   const headlines = [
     'Financial Products Built From First Principles',
@@ -42,7 +42,8 @@
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.9, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
       >
-        <img src={logo} alt="ZeroArk" class="logo" />
+        <LogoMark />
+        <p class="wordmark">Zero<span>Ark</span></p>
       </motion.div>
     </div>
 
@@ -116,18 +117,22 @@
     margin-bottom: 2.5rem;
   }
 
-  .logo {
-    width: min(280px, 70vw);
-    height: auto;
-    display: block;
+  .logo-wrap :global(.logo-mark) {
+    width: min(120px, 28vw);
+    margin: 0 auto 1.25rem;
   }
 
-  .headline-wrap {
-    min-height: 3.2em;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 1.25rem;
+  .wordmark {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--white);
+  }
+
+  .wordmark span {
+    color: var(--red);
   }
 
   .headline h1 {
@@ -135,14 +140,14 @@
     line-height: 1.15;
     font-weight: 500;
     letter-spacing: -0.035em;
-    color: var(--black);
+    color: var(--text);
     max-width: 640px;
   }
 
   .subheadline {
     font-size: clamp(1rem, 2vw, 1.125rem);
     line-height: 1.7;
-    color: var(--gray-600);
+    color: var(--text-muted);
     max-width: 560px;
     margin-bottom: 2.25rem;
   }
@@ -175,14 +180,23 @@
     transform: translateY(-1px);
   }
 
+  .headline-wrap {
+    min-height: 3.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
   .btn-secondary {
-    background: var(--white);
-    color: var(--black);
-    border: 1px solid var(--gray);
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--border);
   }
 
   .btn-secondary:hover {
-    border-color: var(--black);
+    border-color: var(--gray);
+    background: rgba(255, 255, 255, 0.04);
     transform: translateY(-1px);
   }
 </style>

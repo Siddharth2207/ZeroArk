@@ -36,6 +36,6 @@
 <style>
   .page {
     min-height: 100svh;
-    background: var(--white);
+    background: var(--bg);
   }
 </style>

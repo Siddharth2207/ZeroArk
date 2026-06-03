@@ -1,12 +1,12 @@
 <script>
-  import logo from '../../assets/ark_logo_only.png'
+  import LogoMark from './LogoMark.svelte'
 
   let { scrolled = false } = $props()
 </script>
 
 <header class="nav" class:scrolled>
   <a href="#top" class="brand">
-    <img src={logo} alt="" class="brand-icon" />
+    <LogoMark />
     <span class="brand-text">Zero<span>Ark</span></span>
   </a>
   <nav>
@@ -46,9 +46,9 @@
   }
 
   .nav.scrolled {
-    background: rgba(255, 255, 255, 0.82);
+    background: rgba(10, 10, 10, 0.88);
     backdrop-filter: blur(16px);
-    border-bottom-color: var(--gray-200);
+    border-bottom-color: var(--border);
   }
 
   .brand {
@@ -57,9 +57,8 @@
     gap: 0.6rem;
   }
 
-  .brand-icon {
+  .brand :global(.logo-mark) {
     width: 28px;
-    height: auto;
   }
 
   .brand-text {
@@ -68,7 +67,7 @@
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--black);
+    color: var(--white);
   }
 
   .brand-text span {
@@ -83,26 +82,26 @@
   nav a {
     font-size: 0.8125rem;
     font-weight: 500;
-    color: var(--gray-600);
+    color: var(--text-subtle);
     transition: color 0.25s;
   }
 
   nav a:hover {
-    color: var(--black);
+    color: var(--white);
   }
 
   .nav-cta {
     font-size: 0.8125rem;
     font-weight: 500;
     padding: 0.5rem 1rem;
-    background: var(--black);
+    background: var(--red);
     color: var(--white);
     border-radius: 6px;
     transition: background 0.25s, transform 0.25s;
   }
 
   .nav-cta:hover {
-    background: #1a1a1a;
+    background: #e62828;
   }
 
   @media (max-width: 768px) {

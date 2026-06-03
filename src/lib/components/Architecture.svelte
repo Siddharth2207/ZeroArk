@@ -1,6 +1,5 @@
 <script>
   import { motion } from '@humanspeak/svelte-motion'
-  import logoMark from '../../assets/ark_logo_only.png'
 
   const layers = [
     {
@@ -13,7 +12,7 @@
       num: 'Layer 2',
       title: 'Synthetic Assets',
       desc: 'Programmatic representations that track exposure, enable fractional access, and abstract away operational complexity.',
-      stroke: '#525252',
+      stroke: '#888888',
     },
     {
       num: 'Layer 3',
@@ -50,7 +49,13 @@
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
         >
-          <img src={logoMark} alt="" class="diagram-logo" aria-hidden="true" />
+          <div class="diagram-mark" aria-hidden="true">
+            <svg viewBox="0 0 120 80" fill="none">
+              <path d="M10 70 L40 10 L70 70 Z" stroke="#D9D9D9" stroke-width="2" fill="none" stroke-linejoin="round" />
+              <path d="M35 70 L65 10 L95 70 Z" stroke="#888888" stroke-width="2" fill="none" stroke-linejoin="round" />
+              <path d="M55 70 L85 10 L115 70 Z" stroke="#FF2D2D" stroke-width="2" fill="none" stroke-linejoin="round" />
+            </svg>
+          </div>
           <div class="layer-list">
             {#each layers as layer, i}
               <div class="layer-item">
@@ -90,8 +95,10 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    background: var(--black);
+    background: var(--bg-elevated);
     color: var(--white);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
   }
 
   .container {
@@ -133,11 +140,14 @@
     position: relative;
   }
 
-  .diagram-logo {
-    width: 180px;
-    height: auto;
+  .diagram-mark {
+    width: 140px;
     margin-bottom: 2.5rem;
-    opacity: 0.9;
+  }
+
+  .diagram-mark svg {
+    width: 100%;
+    height: auto;
   }
 
   .layer-list {
@@ -198,8 +208,8 @@
       gap: 2.5rem;
     }
 
-    .diagram-logo {
-      width: 140px;
+    .diagram-mark {
+      width: 120px;
     }
   }
 </style>

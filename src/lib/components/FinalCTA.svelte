@@ -21,8 +21,8 @@
 <style>
   .section {
     padding: 5rem 1.5rem 7rem;
-    background: var(--gray-50);
-    border-top: 1px solid var(--gray-200);
+    background: var(--bg);
+    border-top: 1px solid var(--border);
   }
 
   .container {
@@ -33,8 +33,8 @@
   .cta-card {
     text-align: center;
     padding: 3.5rem 2rem;
-    background: var(--white);
-    border: 1px solid var(--gray-200);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
     border-radius: 16px;
   }
 
