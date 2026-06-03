@@ -1,6 +1,5 @@
 <script>
   import { motion } from '@humanspeak/svelte-motion'
-  import nameLogo from '../../assets/zero_ark_name.png'
 </script>
 
 <section class="section" id="vision">
@@ -12,7 +11,7 @@
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
       >
-        <img src={nameLogo} alt="ZeroArk" class="name-logo" />
+        <p class="wordmark">Zero<span>Ark</span></p>
 
         <blockquote>
           <p>
@@ -48,7 +47,8 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    border-top: 1px solid var(--gray-200);
+    background: var(--bg-muted);
+    border-top: 1px solid var(--border);
   }
 
   .container {
@@ -60,11 +60,18 @@
     text-align: center;
   }
 
-  .name-logo {
-    width: min(240px, 60vw);
-    height: auto;
+  .wordmark {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--white);
     margin: 0 auto 3rem;
-    display: block;
+  }
+
+  .wordmark span {
+    color: var(--red);
   }
 
   blockquote p {
@@ -73,7 +80,7 @@
     line-height: 1.45;
     font-weight: 500;
     letter-spacing: -0.025em;
-    color: var(--black);
+    color: var(--text);
     margin-bottom: 3rem;
   }
 
@@ -87,6 +94,6 @@
   .manifesto p {
     font-size: 1rem;
     line-height: 1.75;
-    color: var(--gray-600);
+    color: var(--text-muted);
   }
 </style>

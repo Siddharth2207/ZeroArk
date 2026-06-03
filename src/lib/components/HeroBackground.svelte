@@ -2,9 +2,9 @@
   import { motion } from '@humanspeak/svelte-motion'
 
   const layers = [
-    { stroke: '#D9D9D9', opacity: 0.35, x: -80, y: 20, duration: 28 },
-    { stroke: '#525252', opacity: 0.2, x: 0, y: 0, duration: 22 },
-    { stroke: '#FF2D2D', opacity: 0.12, x: 80, y: -20, duration: 18 },
+    { stroke: '#D9D9D9', opacity: 0.22, x: -80, y: 20, duration: 28 },
+    { stroke: '#737373', opacity: 0.16, x: 0, y: 0, duration: 22 },
+    { stroke: '#FF2D2D', opacity: 0.14, x: 80, y: -20, duration: 18 },
   ]
 </script>
 
@@ -78,10 +78,10 @@
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(rgba(217, 217, 217, 0.25) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(217, 217, 217, 0.25) 1px, transparent 1px);
+      linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
     background-size: 64px 64px;
     mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 20%, transparent 70%);
-    opacity: 0.5;
+    opacity: 0.8;
   }
 </style>

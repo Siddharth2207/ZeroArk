@@ -11,7 +11,7 @@
     {
       label: 'Synthetic Representation',
       desc: 'Programmatic abstraction that mirrors economic exposure without direct ownership.',
-      color: '#525252',
+      color: '#888888',
       layer: 2,
     },
     {
@@ -110,8 +110,8 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    background: var(--gray-50);
-    border-top: 1px solid var(--gray-200);
+    background: var(--bg-muted);
+    border-top: 1px solid var(--border);
   }
 
   .container {
@@ -143,7 +143,7 @@
 
   .lead {
     font-size: 1.0625rem;
-    color: var(--gray-600);
+    color: var(--text-muted);
     line-height: 1.7;
   }
 
@@ -159,15 +159,15 @@
     max-width: 280px;
     text-align: center;
     padding: 2rem 1.5rem;
-    background: var(--white);
-    border: 1px solid var(--gray-200);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
     border-radius: 12px;
     transition: border-color 0.3s, box-shadow 0.3s;
   }
 
   .step:hover {
-    border-color: var(--gray);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
   }
 
   .step-visual {
@@ -188,7 +188,7 @@
 
   .step p {
     font-size: 0.9375rem;
-    color: var(--gray-600);
+    color: var(--text-muted);
     line-height: 1.65;
   }
 
