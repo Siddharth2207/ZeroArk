@@ -1,5 +1,6 @@
 <script>
   import logo from '../../assets/ark_logo_only.png'
+  import ThemeToggle from './ThemeToggle.svelte'
 
   let { scrolled = false } = $props()
 </script>
@@ -10,12 +11,15 @@
     <span class="brand-text">Zero<span>Ark</span></span>
   </a>
   <nav>
-    <a href="#products">Products</a>
+    <a href="#strategies">Capabilities</a>
     <a href="#why">Why ZeroArk</a>
-    <a href="#architecture">Architecture</a>
+    <a href="#process">Process</a>
     <a href="#vision">Vision</a>
   </nav>
-  <a href="#access" class="nav-cta">Get Early Access</a>
+  <div class="nav-actions">
+    <ThemeToggle />
+    <a href="#access" class="nav-cta">Start a Project</a>
+  </div>
 </header>
 
 <style>
@@ -46,9 +50,15 @@
   }
 
   .nav.scrolled {
-    background: rgba(255, 255, 255, 0.82);
+    background: var(--nav-scrolled-bg);
     backdrop-filter: blur(16px);
     border-bottom-color: var(--gray-200);
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
   }
 
   .brand {
@@ -95,14 +105,14 @@
     font-size: 0.8125rem;
     font-weight: 500;
     padding: 0.5rem 1rem;
-    background: var(--black);
-    color: var(--white);
+    background: var(--cta-solid-bg);
+    color: var(--cta-solid-fg);
     border-radius: 6px;
-    transition: background 0.25s, transform 0.25s;
+    transition: background 0.25s, transform 0.25s, opacity 0.25s;
   }
 
   .nav-cta:hover {
-    background: #1a1a1a;
+    opacity: 0.88;
   }
 
   @media (max-width: 768px) {
@@ -112,6 +122,10 @@
 
     nav {
       display: none;
+    }
+
+    .nav-actions {
+      gap: 0.5rem;
     }
 
     .nav-cta {

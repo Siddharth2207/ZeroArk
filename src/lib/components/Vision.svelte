@@ -16,28 +16,24 @@
 
         <blockquote>
           <p>
-            "Financial systems should be composable, programmable, and globally
-            accessible."
+            "Every strategy deserves a path from idea to onchain execution."
           </p>
         </blockquote>
 
         <div class="manifesto">
           <p>
-            We believe the next generation of financial markets will be built on
-            first principles — not inherited infrastructure. ZeroArk exists to
-            engineer the layer between real economic exposure and the structured
-            products that institutions, funds, and individuals will trade tomorrow.
+            ZeroArk operates as a Raindex strategy studio. We write custom
+            Rainlang — limits, auctions, oracle spreads, folios, merkle claims
+            — and deploy on Base, Polygon, and Arbitrum.
           </p>
           <p>
-            Our work sits at the intersection of quantitative finance, systems
-            engineering, and market design. We build the primitives. Our partners
-            build the strategies. The markets evolve.
+            Raindex runs the execution layer: permissionless, non-custodial,
+            perpetual until removed. We handle dotrain, scenarios, GUI, registry.
+            Your strategy goes live with your parameters.
           </p>
           <p>
-            Blockchain is an implementation detail — a settlement and verification
-            layer among many. The product is financial engineering: synthetic
-            assets, structured payoffs, and programmable market infrastructure
-            that works anywhere capital needs to move with precision.
+            Adapt a proven pattern or build anew. You define the strategy.
+            We write Rainlang and deploy.
           </p>
         </div>
       </motion.div>

@@ -2,29 +2,29 @@
   import { motion } from '@humanspeak/svelte-motion'
   import logoMark from '../../assets/ark_logo_only.png'
 
-  const layers = [
+  const steps = [
     {
-      num: 'Layer 1',
-      title: 'Underlying Assets',
-      desc: 'Equities, fixed income, commodities, and derivatives — the economic reality that anchors every instrument.',
+      num: 'Step 1',
+      title: 'Discovery',
+      desc: 'Payoff, pairs, networks, oracles, rules. We turn your requirements into a spec.',
       stroke: '#D9D9D9',
     },
     {
-      num: 'Layer 2',
-      title: 'Synthetic Assets',
-      desc: 'Programmatic representations that track exposure, enable fractional access, and abstract away operational complexity.',
+      num: 'Step 2',
+      title: 'Development',
+      desc: 'Rainlang plus dotrain — scenarios, bindings, deployments, GUI.',
       stroke: '#525252',
     },
     {
-      num: 'Layer 3',
-      title: 'Structured Products',
-      desc: 'Composed financial instruments with defined payoff structures, risk parameters, and automated lifecycle management.',
+      num: 'Step 3',
+      title: 'Deployment',
+      desc: 'Raindex on Base, Polygon, or Arbitrum. Vaults, orders, registry. Live onchain.',
       stroke: '#FF2D2D',
     },
   ]
 </script>
 
-<section class="section" id="architecture">
+<section class="section" id="process">
   <div class="container">
     <div class="layout">
       <div class="copy">
@@ -34,11 +34,11 @@
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
-          <span class="label">The Architecture</span>
-          <h2>Three layers of financial abstraction</h2>
+          <span class="label">How It Works</span>
+          <h2>Idea to live order</h2>
           <p class="lead">
-            Inspired by the geometry of our mark — each layer builds upon the
-            last, transforming raw exposure into engineered financial products.
+            Spec. Write Rainlang. Deploy on Raindex.
+            You keep custody. We do the engineering.
           </p>
         </motion.div>
       </div>
@@ -52,7 +52,7 @@
         >
           <img src={logoMark} alt="" class="diagram-logo" aria-hidden="true" />
           <div class="layer-list">
-            {#each layers as layer, i}
+            {#each steps as step, i}
               <div class="layer-item">
                 <motion.div
                   initial={{ opacity: 0, x: 20 }}
@@ -61,11 +61,11 @@
                   transition={{ duration: 0.6, delay: i * 0.12, ease: [0.16, 1, 0.3, 1] }}
                   style="display: flex; gap: 1.25rem; align-items: flex-start; width: 100%;"
                 >
-              <div class="layer-marker" style:--stroke={layer.stroke}>
+              <div class="layer-marker" style:--stroke={step.stroke}>
                 <svg viewBox="0 0 40 34" fill="none" aria-hidden="true">
                   <path
                     d="M4 30 L20 4 L36 30 Z"
-                    stroke={layer.stroke}
+                    stroke={step.stroke}
                     stroke-width="2"
                     fill="none"
                     stroke-linejoin="round"
@@ -73,9 +73,9 @@
                 </svg>
               </div>
               <div class="layer-text">
-                <span class="layer-num">{layer.num}</span>
-                <h3>{layer.title}</h3>
-                <p>{layer.desc}</p>
+                <span class="layer-num">{step.num}</span>
+                <h3>{step.title}</h3>
+                <p>{step.desc}</p>
               </div>
                 </motion.div>
               </div>
@@ -90,8 +90,8 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    background: var(--black);
-    color: var(--white);
+    background: var(--inverse-bg);
+    color: var(--inverse-fg);
   }
 
   .container {
@@ -119,7 +119,7 @@
   .copy h2 {
     font-size: clamp(1.75rem, 3.5vw, 2.25rem);
     line-height: 1.2;
-    color: var(--white);
+    color: var(--inverse-fg);
     margin-bottom: 1rem;
   }
 
@@ -151,13 +151,13 @@
     gap: 1.25rem;
     align-items: flex-start;
     padding: 1.25rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--panel-border);
     border-radius: 10px;
     transition: border-color 0.3s;
   }
 
   .layer-item:hover {
-    border-color: rgba(255, 255, 255, 0.16);
+    border-color: var(--panel-border-hover);
   }
 
   .layer-marker {
@@ -182,7 +182,7 @@
 
   .layer-text h3 {
     font-size: 1rem;
-    color: var(--white);
+    color: var(--inverse-fg);
     margin-bottom: 0.375rem;
   }
 

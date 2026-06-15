@@ -3,18 +3,18 @@
 
   const cards = [
     {
-      title: 'Financial Engineering',
-      desc: 'Create new financial instruments from existing assets. Model payoffs, structure risk, and compose exposure with mathematical precision.',
+      title: 'Rainlang',
+      desc: 'We author from scratch — or adapt rain.strategies patterns to your payoff, tokens, and logic.',
       num: '01',
     },
     {
-      title: 'Programmable Markets',
-      desc: 'Markets that adapt, settle, and operate automatically. Infrastructure designed for continuous operation and deterministic execution.',
+      title: 'Full Deployment',
+      desc: 'Spec to live Raindex order. Dotrain, networks, vaults, GUI, registry.',
       num: '02',
     },
     {
-      title: 'Global Access',
-      desc: 'Financial products available beyond traditional boundaries. Structured exposure without the constraints of legacy market infrastructure.',
+      title: 'Production',
+      desc: 'Audited, scenario-tested, mainnet. Perpetual execution. No admin keys. Your vaults.',
       num: '03',
     },
   ]
@@ -30,7 +30,7 @@
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
       >
         <span class="label">Why ZeroArk</span>
-        <h2>Financial infrastructure for the next era</h2>
+        <h2>We write. We deploy.</h2>
       </motion.div>
     </div>
 

@@ -2,7 +2,7 @@
   import { MotionConfig } from '@humanspeak/svelte-motion'
   import Nav from './lib/components/Nav.svelte'
   import Hero from './lib/components/Hero.svelte'
-  import AssetsFlow from './lib/components/AssetsFlow.svelte'
+  import Strategies from './lib/components/Strategies.svelte'
   import WhyZeroArk from './lib/components/WhyZeroArk.svelte'
   import Architecture from './lib/components/Architecture.svelte'
   import Vision from './lib/components/Vision.svelte'
@@ -23,7 +23,7 @@
     <Nav {scrolled} />
     <main>
       <Hero />
-      <AssetsFlow />
+      <Strategies />
       <WhyZeroArk />
       <Architecture />
       <Vision />
@@ -36,6 +36,10 @@
 <style>
   .page {
     min-height: 100svh;
-    background: var(--white);
+    background: var(--bg);
+    color: var(--fg);
+    transition:
+      background 0.3s var(--ease-out),
+      color 0.3s var(--ease-out);
   }
 </style>

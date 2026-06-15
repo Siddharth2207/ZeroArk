@@ -5,11 +5,11 @@
   import logo from '../../assets/zero_ark_final.png'
 
   const headlines = [
-    'Financial Products Built From First Principles',
-    'Synthetic Markets. Real Exposure.',
-    'Structured Finance For A Programmable World.',
-    'Build. Structure. Trade.',
-    'Financial Engineering Without Borders.',
+    'We Write. We Deploy.',
+    'Custom Raindex Strategies.',
+    'Spec to Live Order.',
+    'Rainlang. Onchain.',
+    'Your Logic. Our Code.',
   ]
 
   let index = $state(0)
@@ -67,9 +67,9 @@
         transition={{ duration: 0.8, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
         style="display: block;"
       >
-        ZeroArk transforms underlying assets into programmable financial products,
-        enabling synthetic exposure, structured strategies, and next-generation
-        market infrastructure.
+        ZeroArk writes and deploys onchain strategies on Raindex.
+        Describe what you need — we handle Rainlang, config, and deployment
+        on Base, Polygon, and Arbitrum.
       </motion.span>
     </p>
 
@@ -80,8 +80,8 @@
         transition={{ duration: 0.8, delay: 0.65, ease: [0.16, 1, 0.3, 1] }}
         style="display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center;"
       >
-        <a href="#access" class="btn btn-primary">Get Early Access</a>
-        <a href="#vision" class="btn btn-secondary">Read the Thesis</a>
+        <a href="#access" class="btn btn-primary">Start a Project</a>
+        <a href="#strategies" class="btn btn-secondary">See Capabilities</a>
       </motion.div>
     </div>
   </div>
@@ -120,6 +120,7 @@
     width: min(280px, 70vw);
     height: auto;
     display: block;
+    border-radius: 1.25rem;
   }
 
   .headline-wrap {
@@ -176,13 +177,13 @@
   }
 
   .btn-secondary {
-    background: var(--white);
-    color: var(--black);
-    border: 1px solid var(--gray);
+    background: var(--bg-elevated);
+    color: var(--fg);
+    border: 1px solid var(--border-strong);
   }
 
   .btn-secondary:hover {
-    border-color: var(--black);
+    border-color: var(--fg);
     transform: translateY(-1px);
   }
 </style>

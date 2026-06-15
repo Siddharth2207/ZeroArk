@@ -11,7 +11,7 @@
     <p class="copy">&copy; {new Date().getFullYear()} ZeroArk. All rights reserved.</p>
     <div class="links">
       <a href="mailto:contact@zeroark.com">Contact</a>
-      <a href="#vision">Thesis</a>
+      <a href="#strategies">Capabilities</a>
     </div>
   </div>
 </footer>
