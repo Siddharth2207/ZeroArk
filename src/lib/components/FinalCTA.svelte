@@ -11,8 +11,9 @@
         viewport={{ once: true, amount: 0.4 }}
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
       >
-        <h2>Ready to experience the next generation of financial products?</h2>
-        <a href="mailto:contact@zeroark.com" class="btn">Get Early Access</a>
+        <h2>Have a strategy?</h2>
+        <p class="cta-lead">Tell us what to build. We write Rainlang and deploy on Raindex.</p>
+        <a href="mailto:contact@zeroark.com" class="btn">Start a Project</a>
       </motion.div>
     </div>
   </div>
@@ -41,6 +42,13 @@
   .cta-card h2 {
     font-size: clamp(1.375rem, 3vw, 1.75rem);
     line-height: 1.35;
+    margin-bottom: 1rem;
+  }
+
+  .cta-lead {
+    font-size: 1rem;
+    color: var(--gray-600);
+    line-height: 1.65;
     margin-bottom: 2rem;
   }
 

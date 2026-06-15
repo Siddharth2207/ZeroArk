@@ -10,12 +10,12 @@
     <span class="brand-text">Zero<span>Ark</span></span>
   </a>
   <nav>
-    <a href="#products">Products</a>
+    <a href="#strategies">Capabilities</a>
     <a href="#why">Why ZeroArk</a>
-    <a href="#architecture">Architecture</a>
+    <a href="#process">Process</a>
     <a href="#vision">Vision</a>
   </nav>
-  <a href="#access" class="nav-cta">Get Early Access</a>
+  <a href="#access" class="nav-cta">Start a Project</a>
 </header>
 
 <style>
