@@ -131,7 +131,7 @@
 
   .card {
     padding: 1.75rem;
-    background: var(--white);
+    background: var(--card-bg);
     border: 1px solid var(--gray-200);
     border-radius: 12px;
     transition: border-color 0.3s, box-shadow 0.3s;

@@ -23,6 +23,17 @@
       rel="stylesheet"
     />
     <title>ZeroArk — Strategy Development & Deployment</title>
+    <script>
+      ;(function () {
+        try {
+          var t = localStorage.getItem('zeroark-theme')
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          }
+          document.documentElement.dataset.theme = t
+        } catch (e) {}
+      })()
+    </script>
   </head>
   <body>
     <div id="app"></div>

@@ -90,8 +90,8 @@
 <style>
   .section {
     padding: 7rem 1.5rem;
-    background: var(--black);
-    color: var(--white);
+    background: var(--inverse-bg);
+    color: var(--inverse-fg);
   }
 
   .container {
@@ -119,7 +119,7 @@
   .copy h2 {
     font-size: clamp(1.75rem, 3.5vw, 2.25rem);
     line-height: 1.2;
-    color: var(--white);
+    color: var(--inverse-fg);
     margin-bottom: 1rem;
   }
 
@@ -151,13 +151,13 @@
     gap: 1.25rem;
     align-items: flex-start;
     padding: 1.25rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--panel-border);
     border-radius: 10px;
     transition: border-color 0.3s;
   }
 
   .layer-item:hover {
-    border-color: rgba(255, 255, 255, 0.16);
+    border-color: var(--panel-border-hover);
   }
 
   .layer-marker {
@@ -182,7 +182,7 @@
 
   .layer-text h3 {
     font-size: 1rem;
-    color: var(--white);
+    color: var(--inverse-fg);
     margin-bottom: 0.375rem;
   }
 

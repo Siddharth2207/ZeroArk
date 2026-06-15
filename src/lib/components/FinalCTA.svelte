@@ -34,7 +34,7 @@
   .cta-card {
     text-align: center;
     padding: 3.5rem 2rem;
-    background: var(--white);
+    background: var(--card-bg);
     border: 1px solid var(--gray-200);
     border-radius: 16px;
   }

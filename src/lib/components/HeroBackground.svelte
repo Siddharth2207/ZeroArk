@@ -78,8 +78,8 @@
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(rgba(217, 217, 217, 0.25) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(217, 217, 217, 0.25) 1px, transparent 1px);
+      linear-gradient(var(--hero-grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
     background-size: 64px 64px;
     mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 20%, transparent 70%);
     opacity: 0.5;

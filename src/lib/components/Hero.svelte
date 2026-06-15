@@ -120,6 +120,7 @@
     width: min(280px, 70vw);
     height: auto;
     display: block;
+    border-radius: 1.25rem;
   }
 
   .headline-wrap {
@@ -176,13 +177,13 @@
   }
 
   .btn-secondary {
-    background: var(--white);
-    color: var(--black);
-    border: 1px solid var(--gray);
+    background: var(--bg-elevated);
+    color: var(--fg);
+    border: 1px solid var(--border-strong);
   }
 
   .btn-secondary:hover {
-    border-color: var(--black);
+    border-color: var(--fg);
     transform: translateY(-1px);
   }
 </style>

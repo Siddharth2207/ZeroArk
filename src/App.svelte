@@ -36,6 +36,10 @@
 <style>
   .page {
     min-height: 100svh;
-    background: var(--white);
+    background: var(--bg);
+    color: var(--fg);
+    transition:
+      background 0.3s var(--ease-out),
+      color 0.3s var(--ease-out);
   }
 </style>
